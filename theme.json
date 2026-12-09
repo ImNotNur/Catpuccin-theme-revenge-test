@@ -1,0 +1,145 @@
+{
+  "name": "Catppuccin AMOLED Nightsky",
+  "description": "True AMOLED Catppuccin Mocha theme with nightsky meteor wallpaper",
+  "authors": [
+    {
+      "name": "ImNotNur",
+      "id": "000000000000000000"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#000000",
+      "#ffffff"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#050508",
+      "#f2f3f5"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0b0b10",
+      "#ebedef"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#000000",
+      "#e3e5e8"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#cba6f7",
+      "#5865f2"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#0f0f16",
+      "#ffffff"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#11111b",
+      "#ebedef"
+    ],
+    "CHAT_BACKGROUND": [
+      "#000000",
+      "#ffffff"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#000000",
+      "#ffffff"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#050508",
+      "#f2f3f5"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#000000",
+      "#e3e5e8"
+    ],
+    "HEADER_PRIMARY": [
+      "#cdd6f4",
+      "#060607"
+    ],
+    "HEADER_SECONDARY": [
+      "#a6adc8",
+      "#4e5058"
+    ],
+    "TEXT_NORMAL": [
+      "#cdd6f4",
+      "#2e3338"
+    ],
+    "TEXT_MUTED": [
+      "#7f849c",
+      "#747f8d"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#bac2de",
+      "#4e5058"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#f5c2e7",
+      "#060607"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#cba6f7",
+      "#060607"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#585b70",
+      "#747f8d"
+    ],
+    "STATUS_ONLINE": [
+      "#a6e3a1",
+      "#3ba55d"
+    ],
+    "STATUS_IDLE": [
+      "#f9e2af",
+      "#faa81a"
+    ],
+    "STATUS_DND": [
+      "#f38ba8",
+      "#ed4245"
+    ],
+    "STATUS_OFFLINE": [
+      "#6c7086",
+      "#747f8d"
+    ],
+    "TEXT_LINK": [
+      "#89b4fa",
+      "#0068e0"
+    ],
+    "MENTION_BACKGROUND": [
+      "rgba(203, 166, 247, 0.15)",
+      "rgba(88, 101, 242, 0.15)"
+    ],
+    "MENTION_FOREGROUND": [
+      "#cba6f7",
+      "#5865f2"
+    ],
+    "BUTTON_SECONDARY_BACKGROUND": [
+      "#181825",
+      "#e3e5e8"
+    ],
+    "BUTTON_SECONDARY_HOVER_BACKGROUND": [
+      "#313244",
+      "#d4d7dc"
+    ]
+  },
+  "rawColors": {
+    "BRAND_260": "#f5c2e7",
+    "BRAND_360": "#f5bde6",
+    "BRAND_500": "#cba6f7",
+    "BRAND_560": "#b4befe",
+    "BRAND_600": "#89b4fa",
+    "PRIMARY_500": "#cdd6f4",
+    "PRIMARY_600": "#000000",
+    "PRIMARY_630": "#050508",
+    "PRIMARY_660": "#000000",
+    "PRIMARY_700": "#000000",
+    "PRIMARY_800": "#000000",
+    "ACCENT": "#f5c2e7",
+    "MENTION": "#cba6f7"
+  },
+  "background": {
+    "blur": 0.0,
+    "url": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/lit-up-sky.jpg",
+    "alpha": 0.25
+  },
+  "spec": 2
+  }
