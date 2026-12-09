@@ -1,13 +1,17 @@
 {
   "name": "Catppuccin AMOLED Nightsky",
-  "description": "True AMOLED Catppuccin Mocha theme with nightsky meteor wallpaper and Terminus font",
+  "description": "True AMOLED Catppuccin Mocha theme with nightsky meteor wallpaper",
   "authors": [
     {
-      "name": "ImNotNur",
+      "name": "ImNotNurgamingYT",
       "id": "000000000000000000"
     }
   ],
   "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#181825",
+      "#e3e5e8"
+    ],
     "BACKGROUND_PRIMARY": [
       "#000000",
       "#ffffff"
@@ -32,13 +36,13 @@
       "#0f0f16",
       "#ffffff"
     ],
-    "CHANNELTEXTAREA_BACKGROUND": [
-      "#11111b",
-      "#ebedef"
-    ],
-    "CHAT_BACKGROUND": [
+    "BACKGROUND_MOBILE_PRIMARY": [
       "#000000",
       "#ffffff"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#050508",
+      "#f2f3f5"
     ],
     "BG_BASE_PRIMARY": [
       "#000000",
@@ -51,6 +55,22 @@
     "BG_BASE_TERTIARY": [
       "#000000",
       "#e3e5e8"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0b0b10",
+      "#ffffff"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#11111b",
+      "#f2f3f5"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#11111b",
+      "#ebedef"
+    ],
+    "CHAT_BACKGROUND": [
+      "#00000000",
+      "#ffffff"
     ],
     "HEADER_PRIMARY": [
       "#cdd6f4",
@@ -139,30 +159,7 @@
   "background": {
     "blur": 0.0,
     "url": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/lit-up-sky.jpg",
-    "alpha": 0.25
-  },
-  "fonts": {
-    "ggsans-Normal": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-NormalItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-Medium": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-MediumItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-Semibold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-SemiboldItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-Bold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-BoldItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-ExtraBold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "ggsans-ExtraBoldItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-Normal": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-NormalItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-Medium": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-MediumItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-Semibold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-SemiboldItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-Bold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-BoldItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "NotoSans-ExtraBoldItalic": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus-4.49.3.ttf",
-    "SourceCodePro-Semibold": "https://raw.githubusercontent.com/ImNotNur/catppuccin-amoled-terminus/main/assets/Terminus4.49.3.ttf"
+    "alpha": 0.45
   },
   "spec": 2
-  }
+}
